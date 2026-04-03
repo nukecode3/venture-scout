@@ -2,20 +2,63 @@
 
 import { useThemeContext } from "./ThemeProvider";
 
-export function Header() {
+type Tab = "chat" | "documents" | "datafarm";
+
+interface HeaderProps {
+  activeTab: Tab;
+  onTabChange: (tab: Tab) => void;
+}
+
+export function Header({ activeTab, onTabChange }: HeaderProps) {
   const { isDark, toggleTheme } = useThemeContext();
 
   return (
     <header className="flex items-center justify-between px-6 py-3 border-b border-border bg-card">
-      <div className="flex items-center gap-3">
-        <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-          <span className="text-primary-foreground font-bold text-sm">VS</span>
+      <div className="flex items-center gap-6">
+        <div className="flex items-center gap-3">
+          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
+            <span className="text-primary-foreground font-bold text-sm">VS</span>
+          </div>
+          <div>
+            <h1 className="text-lg font-semibold">Venture Scout</h1>
+            <p className="text-xs text-muted-foreground">
+              AI-Powered Startup Sourcing
+            </p>
+          </div>
         </div>
-        <div>
-          <h1 className="text-lg font-semibold">Venture Scout</h1>
-          <p className="text-xs text-muted-foreground">
-            AI-Powered Startup Sourcing
-          </p>
+
+        {/* Tab buttons */}
+        <div className="flex items-center gap-1 bg-accent/50 rounded-lg p-1">
+          <button
+            onClick={() => onTabChange("chat")}
+            className={`px-3 py-1.5 rounded-md text-sm font-medium transition-colors ${
+              activeTab === "chat"
+                ? "bg-background text-foreground shadow-sm"
+                : "text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            Chat
+          </button>
+          <button
+            onClick={() => onTabChange("documents")}
+            className={`px-3 py-1.5 rounded-md text-sm font-medium transition-colors ${
+              activeTab === "documents"
+                ? "bg-background text-foreground shadow-sm"
+                : "text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            Documents
+          </button>
+          <button
+            onClick={() => onTabChange("datafarm")}
+            className={`px-3 py-1.5 rounded-md text-sm font-medium transition-colors ${
+              activeTab === "datafarm"
+                ? "bg-background text-foreground shadow-sm"
+                : "text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            Data Farm
+          </button>
         </div>
       </div>
 

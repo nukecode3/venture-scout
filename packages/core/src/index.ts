@@ -5,3 +5,4 @@ export * from "./utils/index";
 export * from "./scrapers/index";
 export * from "./db/database";
 export * from "./vectors/index";
+export * from "./agents/index";
