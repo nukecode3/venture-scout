@@ -1,4 +1,4 @@
-import type { EnrichedStartup } from "./startup.js";
+import type { EnrichedStartup } from "./startup";
 
 export interface ScoringCriteria {
   teamStrength: number;

@@ -1,1 +1,1 @@
-export { exportToNotionTool } from "../tools/export-notion.js";
+export { exportToNotionTool } from "../tools/export-notion";

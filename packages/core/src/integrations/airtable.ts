@@ -1,1 +1,1 @@
-export { exportToAirtableTool } from "../tools/export-airtable.js";
+export { exportToAirtableTool } from "../tools/export-airtable";

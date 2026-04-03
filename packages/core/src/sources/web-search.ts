@@ -1,7 +1,7 @@
-import { RateLimiter } from "../utils/rate-limit.js";
-import { normalizePartialStartup } from "../utils/normalize.js";
-import type { Startup, DataSource } from "../types/index.js";
-import type { SearchParams } from "../types/search.js";
+import { RateLimiter } from "../utils/rate-limit";
+import { normalizePartialStartup } from "../utils/normalize";
+import type { Startup, DataSource } from "../types/index";
+import type { SearchParams } from "../types/search";
 
 const TAVILY_API_BASE = "https://api.tavily.com";
 

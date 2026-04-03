@@ -1,4 +1,4 @@
-import type { Startup } from "../types/index.js";
+import type { Startup } from "../types/index";
 
 function normalizeDomain(domain: string): string {
   return domain

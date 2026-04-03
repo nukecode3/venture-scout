@@ -1,7 +1,7 @@
 import { z } from "zod";
-import type { ToolDefinition } from "./tool-definition.js";
-import type { EnrichedStartup } from "../types/index.js";
-import type { ScoredStartup, ScoringCriteria } from "../types/scoring.js";
+import type { ToolDefinition } from "./tool-definition";
+import type { EnrichedStartup } from "../types/index";
+import type { ScoredStartup, ScoringCriteria } from "../types/scoring";
 
 const DEFAULT_CRITERIA: ScoringCriteria = {
   teamStrength: 0.25,

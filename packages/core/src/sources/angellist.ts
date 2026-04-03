@@ -1,7 +1,7 @@
-import { RateLimiter } from "../utils/rate-limit.js";
-import { normalizeStage, normalizePartialStartup } from "../utils/normalize.js";
-import type { Startup, DataSource } from "../types/index.js";
-import type { SearchParams } from "../types/search.js";
+import { RateLimiter } from "../utils/rate-limit";
+import { normalizeStage, normalizePartialStartup } from "../utils/normalize";
+import type { Startup, DataSource } from "../types/index";
+import type { SearchParams } from "../types/search";
 
 const API_BASE = "https://api.wellfound.com/graphql";
 

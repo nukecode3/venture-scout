@@ -1,10 +1,10 @@
-import type { Startup, DataSource } from "../types/index.js";
-import type { SearchParams, SearchResult } from "../types/search.js";
-import { deduplicateStartups } from "../utils/dedup.js";
-import { CrunchbaseSource } from "./crunchbase.js";
-import { PitchBookSource } from "./pitchbook.js";
-import { AngelListSource } from "./angellist.js";
-import { WebSearchSource } from "./web-search.js";
+import type { Startup, DataSource } from "../types/index";
+import type { SearchParams, SearchResult } from "../types/search";
+import { deduplicateStartups } from "../utils/dedup";
+import { CrunchbaseSource } from "./crunchbase";
+import { PitchBookSource } from "./pitchbook";
+import { AngelListSource } from "./angellist";
+import { WebSearchSource } from "./web-search";
 
 interface SourceConfig {
   crunchbaseApiKey?: string;
@@ -94,7 +94,7 @@ export async function aggregateSearch(
   };
 }
 
-export { CrunchbaseSource } from "./crunchbase.js";
-export { PitchBookSource } from "./pitchbook.js";
-export { AngelListSource } from "./angellist.js";
-export { WebSearchSource } from "./web-search.js";
+export { CrunchbaseSource } from "./crunchbase";
+export { PitchBookSource } from "./pitchbook";
+export { AngelListSource } from "./angellist";
+export { WebSearchSource } from "./web-search";

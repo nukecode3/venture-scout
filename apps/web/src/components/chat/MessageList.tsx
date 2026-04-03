@@ -55,8 +55,8 @@ export function MessageList({ messages }: MessageListProps) {
 }
 
 const SUGGESTIONS = [
-  "Find seed-stage AI startups in healthcare",
-  "Search for climate tech companies raising seed rounds",
-  "What are the hottest fintech startups in Europe?",
-  "Find developer tools startups at pre-seed stage",
+  "Ingest the latest YC W24 batch and find AI startups",
+  "Score and analyze the top climate tech seed deals",
+  "Run a full deal analysis on [company name]",
+  "Draft an outreach email to a promising founder",
 ];

@@ -1,7 +1,7 @@
 import { z } from "zod";
-import type { ToolDefinition } from "./tool-definition.js";
-import type { SearchResult } from "../types/search.js";
-import { aggregateSearch } from "../sources/index.js";
+import type { ToolDefinition } from "./tool-definition";
+import type { SearchResult } from "../types/search";
+import { aggregateSearch } from "../sources/index";
 
 const inputSchema = z.object({
   vertical: z.string().describe("Market vertical to search (e.g. 'AI/ML', 'climate tech', 'fintech')"),

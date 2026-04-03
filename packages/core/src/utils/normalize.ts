@@ -1,5 +1,5 @@
 import { randomUUID } from "crypto";
-import type { FundingStage, Startup } from "../types/index.js";
+import type { FundingStage, Startup } from "../types/index";
 
 export function normalizeStage(raw: string): FundingStage {
   const lower = raw.toLowerCase().trim();

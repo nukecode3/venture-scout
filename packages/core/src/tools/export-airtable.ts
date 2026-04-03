@@ -1,8 +1,8 @@
 import { z } from "zod";
 import Airtable from "airtable";
-import type { ToolDefinition } from "./tool-definition.js";
-import type { ScoredStartup } from "../types/scoring.js";
-import type { ExportResult } from "../types/export.js";
+import type { ToolDefinition } from "./tool-definition";
+import type { ScoredStartup } from "../types/scoring";
+import type { ExportResult } from "../types/export";
 
 const inputSchema = z.object({
   startups: z.array(z.any()).describe("Array of ScoredStartup objects to export"),

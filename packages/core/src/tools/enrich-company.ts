@@ -1,7 +1,7 @@
 import { z } from "zod";
-import type { ToolDefinition } from "./tool-definition.js";
-import type { EnrichedStartup, Founder, FundingRound, TractionMetrics } from "../types/index.js";
-import { createStartupId } from "../utils/normalize.js";
+import type { ToolDefinition } from "./tool-definition";
+import type { EnrichedStartup, Founder, FundingRound, TractionMetrics } from "../types/index";
+import { createStartupId } from "../utils/normalize";
 
 const inputSchema = z.object({
   companyName: z.string().describe("Name of the company to enrich"),

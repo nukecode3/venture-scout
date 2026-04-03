@@ -1,4 +1,4 @@
-import type { DataSource, FundingStage, Startup } from "./startup.js";
+import type { DataSource, FundingStage, Startup } from "./startup";
 
 export interface SearchParams {
   vertical: string;
